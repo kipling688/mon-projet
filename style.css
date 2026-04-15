@@ -1,0 +1,115 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:#f5f6fa;
+}
+
+/* HEADER */
+header{
+    background:linear-gradient(135deg,#1e1e2f,#3a3a55);
+    color:white;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+}
+
+nav a{
+    color:white;
+    margin-left:15px;
+    text-decoration:none;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:40px;
+    background:linear-gradient(to right,#ff9a00,#ff5e00);
+    color:white;
+}
+
+/* TITRE */
+.titre{
+    text-align:center;
+    margin:30px;
+}
+
+/* PRODUITS */
+.produits{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+/* CARD */
+.card{
+    background:white;
+    padding:15px;
+    border-radius:15px;
+    width:220px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+/* BUTTON */
+button{
+    background:linear-gradient(135deg,orange,#ff5e00);
+    color:white;
+    border:none;
+    padding:10px;
+    width:100%;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+/* PANIER */
+#panier p{
+    background:white;
+    margin:10px;
+    padding:10px;
+    border-radius:8px;
+}
+
+#total{
+    text-align:center;
+    font-size:20px;
+    margin:20px;
+}
+
+/* FORM */
+form{
+    width:300px;
+    margin:40px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
